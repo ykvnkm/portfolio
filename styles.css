@@ -483,6 +483,7 @@ section, footer{ background: var(--beige); }
   background: transparent;
   cursor: pointer;
 }
+.card__media--business{ aspect-ratio: 808 / 632; }
 .card__media img{
   width:100%;
   height:100%;
@@ -979,7 +980,7 @@ a.exp__row{ cursor: pointer; }
 .brief__sections{
   display: flex; flex-direction: column;
   gap: 14px;
-  max-height: 60vh;
+  max-height: min(60vh, 100dvh - 280px);
   overflow-y: auto;
   margin: 0 -4px;
   padding: 0 4px 4px;
